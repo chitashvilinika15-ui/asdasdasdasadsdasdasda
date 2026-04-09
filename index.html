@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Card Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT SIDE (CARDS) -->
+  <div class="cards">
+    <div class="card front">
+      <div class="circle"></div>
+      <div class="circle small"></div>
+
+      <p id="card-number">0000 0000 0000 0000</p>
+
+      <div class="card-bottom">
+        <span id="card-name">JANE APPLESEED</span>
+        <span id="card-date">00/00</span>
+      </div>
+    </div>
+
+    <div class="card back">
+      <div class="black-strip"></div>
+      <div class="cvc-box" id="card-cvc">000</div>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE (FORM) -->
+  <div class="form">
+    <label>CARDHOLDER NAME</label>
+    <input type="text" id="name" placeholder="e.g. Jane Appleseed">
+
+    <label>CARD NUMBER</label>
+    <input type="text" id="number" placeholder="e.g. 1234 5678 9123 0000">
+
+    <div class="row">
+      <div>
+        <label>EXP. DATE (MM/YY)</label>
+        <div class="date">
+          <input type="text" id="month" placeholder="MM">
+          <input type="text" id="year" placeholder="YY">
+        </div>
+      </div>
+
+      <div>
+        <label>CVC</label>
+        <input type="text" id="cvc" placeholder="e.g. 123">
+      </div>
+    </div>
+
+    <button>Confirm</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
